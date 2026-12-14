@@ -61,3 +61,6 @@ python piedra_papel_o_tijera.py
 - Visual Studio Code
 - GitHub
 - RAPTOR (diagramas de flujo)
+
+## Enlaces externos
+- https://youtu.be/N5TErs_wj8w
