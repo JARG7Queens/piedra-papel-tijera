@@ -64,3 +64,4 @@ python piedra_papel_o_tijera.py
 
 ## Enlaces externos
 - https://youtu.be/N5TErs_wj8w
+- https://youtu.be/0rPKMXHmyig
